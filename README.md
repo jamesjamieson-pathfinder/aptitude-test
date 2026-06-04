@@ -1,6 +1,6 @@
 # Career Pathfinder — Module 2: Aptitude Test
 
-A standalone aptitude test for children aged 9–11. Tests 7 natural strength areas and produces a visual profile with career suggestions.
+A standalone aptitude test for children  aged 9–11. Tests 7 natural strength areas and produces a visual profile with career suggestions.
 
 ## What it tests
 - Words & Communication
